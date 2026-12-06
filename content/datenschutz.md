@@ -7,16 +7,14 @@ title: Datenschutz
 Im Folgenden möchten wir Sie aufklären, wie Ihre Daten von uns verarbeitet werden.
 
 **Verantwortlich im Sinne der DSGVO ist:**\
-IG Basket Bears 05 e.V\
-Unter den Erlen 7\
-51145 Köln
+Der Verein IG Basket Bears Krefeld e. V., vertreten durch den vertretungsberechtigten Vorstand.
 
-E-Mail: sven.kaiser@basketbears.de
+Die Postanschrift sowie die weiteren Kontaktdaten des Vereins entnehmen Sie bitte unserem [Impressum](/impressum).
 
 **Unseren Datenschutzbeauftragten erreichen sie unter:**\
-Sven Kaiser\
-Unter den Erlen 7\
-51145 Köln
+Patrick Weirauch\
+Am Wiedenhof 2\
+40489 Düsseldorf
 
 E-Mail: datenschutz@basketbears.de
 

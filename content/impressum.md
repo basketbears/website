@@ -3,12 +3,12 @@ layout: page
 title: Impressum
 ---
 **Für den Inhalt der Seiten der Basket Bears ist verantwortlich:**\
-Sven Kaiser [sven.kaiser@basketbears.de](mailto:sven.kaiser@basketbears.de)\
-Unter den Erlen 7\
-51145 Köln
+Patrick Weirauch [patrick.weirauch@basketbears.de](mailto:patrick.weirauch@basketbears.de)\
+Am Wiedenhof 2\
+40489 Düsseldorf
 
 **Weitere Ansprechpartner der Basket Bears:**\
-Stephan Parthier [stephan.parthier@basketbears.de](mailto:stephan.parthier@basketbears.de)
+Sven Kaiser [sven.kaiser@basketbears.de](mailto:sven.kaiser@basketbears.de)
 
 Vereinsregister Nr. Amtsgericht Krefeld: 3269\
 Verbandsregister Nr. Behindertensportbund NRW 4238

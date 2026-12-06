@@ -5,7 +5,7 @@ title: Über uns
 
 <div class="column is-12" markdown="1">
 
-**Seit nun mehr als 15 Jahren, stehen die Basket Bears für Rollstuhlbasketball in Krefeld.**
+**Seit nun mehr als 20 Jahren, stehen die Basket Bears für Rollstuhlbasketball in Krefeld.**
 
 Als Teil einer inklusive Gemeinschaft verstehen wir es als Selbstverständlichkeit, dass Menschen mit und ohne Behinderung gemeinsame Interessen teilen, miteinander und voneinander lernen und gemeinsame Ziele erreichen.
 

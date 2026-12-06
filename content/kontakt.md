@@ -32,39 +32,42 @@ Anfahrt über den Lehrerparkplatz am Winnertzweg
 <div class="column is-6" markdown="1">
 <div class="block">
 
-{% include person-card.html
-  title="1. Vorsitzender"
-  name="Stephan Parthier"
-  email="stephan.parthier@basketbears.de"
-  emailText="stephan.parthier&ZeroWidthSpace;@basketbears.de"
-%}
-
-</div>
-</div>
-<div class="column is-6" markdown="1">
-<div class="block">
-
-{% assign robin=site.data.people['robin0-0'] %}
-{% include person-card.html
-  title="Behindertenbeauftragter"
-  name="Robin Croonenbroeck"
-  email="robin.croenenbroeck@basketbears.de"
-  emailText="robin.croenenbroeck&ZeroWidthSpace;@basketbears.de"
-  image=robin.profileImage
-%}
-
-</div>
-</div>
-<div class="column is-6" markdown="1">
-<div class="block">
-
 {% assign sven=site.data.people['sven0-0'] %}
 {% include person-card.html
-  title="Sportliche Leitung"
+  title="1. Vorsitzender"
   name="Sven Kaiser"
   email="sven.kaiser@basketbears.de"
   emailText="sven.kaiser&ZeroWidthSpace;@basketbears.de"
   image=sven.profileImage
+%}
+
+</div>
+</div>
+
+<div class="column is-6" markdown="1">
+<div class="block">
+
+{% assign patrick=site.data.people['patrick0-0'] %}
+{% include person-card.html
+  title="2. Vorsitzender"
+  name="Patrick Weirauch"
+  email="patrick.weirauch@basketbears.de"
+  emailText="patrick.weirauch&ZeroWidthSpace;@basketbears.de"
+  image=patrick.profileImage
+%}
+
+</div>
+</div>
+<div class="column is-6" markdown="1">
+<div class="block">
+
+{% assign jill=site.data.people['jill0-0'] %}
+{% include person-card.html
+  title="Vertreterin für Menschen mit Behinderung"
+  name="Jill Kaiser"
+  email="jill.kaiser@basketbears.de"
+  emailText="jill.kaiser&ZeroWidthSpace;@basketbears.de"
+  image=jill.profileImage
 %}
 
 </div>
