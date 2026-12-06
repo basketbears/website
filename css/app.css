@@ -466,13 +466,9 @@ a.navbar-item:focus, a.navbar-item:focus-within, a.navbar-item:hover, a.navbar-i
 
 /* Bulma Helpers */
 
-.has-background-light { background-color: whitesmoke !important; }
-
 .has-text-danger { color: #f14668 !important; }
 
 a.has-text-danger:hover, a.has-text-danger:focus { color: #ee1742 !important; }
-
-.has-text-grey { color: #7a7a7a !important; }
 
 .is-align-items-center { align-items: center !important; }
 
@@ -487,8 +483,6 @@ a.has-text-danger:hover, a.has-text-danger:focus { color: #ee1742 !important; }
 .pl-4 { padding-left: 1rem !important; }
 
 .is-size-5 { font-size: 1.25rem !important; }
-
-.is-size-6 { font-size: 1rem !important; }
 
 @media screen and (max-width: 768px) {
   .is-size-6-mobile { font-size: 1rem !important; } }
